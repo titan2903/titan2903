@@ -2,7 +2,7 @@
 
 # Titanio Yudista
 
-**Embedded Systems & IoT · AI / Machine Learning · Data Engineering · Software Engineering**
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=620&lines=Embedded+Systems+Engineer;IoT+Engineer;AI+%2F+Machine+Learning+Engineer;Data+Engineer;Software+Engineer" alt="Embedded Systems Engineer · IoT Engineer · AI / Machine Learning Engineer · Data Engineer · Software Engineer" /></a>
 
 Data Science student at Cakrawala University · Jakarta, Indonesia
 
