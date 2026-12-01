@@ -30,20 +30,6 @@ I build systems where **hardware, software, and data meet** — from ESP32 senso
 | **Data Engineering & Analytics** | ELT pipelines, lakehouse and data warehouse modeling, BI dashboards |
 | **Software Engineering** | REST / GraphQL backends, web & WebGIS applications, CI/CD, containers and cloud |
 
-## Selected Projects
-
-| Project | Domain | Summary |
-|---|---|---|
-| [Gas Leak & Fire Early Warning System](https://github.com/titan2903/gas-leak-warning-system) | IoT | ESP32 with MQ-2/MQ-5 and flame sensors, MQTT, InfluxDB, Python Dash dashboard, Telegram alerts, OTA updates |
-| [Smart Motion Alert System](https://github.com/titan2903/smart-motion-alert-system-with-button-simulation) | Embedded | Motion detection and alerting firmware in C++ with button simulation |
-| [ROS Robotics Test](https://github.com/titan2903/widya-ros-test) | Robotics | Robotics software engineering assessment built with ROS and C++ |
-| [BAF Fraud Detection](https://github.com/titan2903/baf-fraud-detection) | Machine Learning | LightGBM fraud detection for bank account applications, served with FastAPI and Docker |
-| [CoreTax Sentiment Analysis](https://github.com/titan2903/coretax-sentiment-analysis) | NLP | Indonesian Play Store reviews — TF-IDF, Naive Bayes, and Logistic Regression |
-| [ELT to Lakehouse](https://github.com/titan2903/elt-to-lakehouse) | Data Engineering | Batch ELT migrated to a mini lakehouse — Airflow, dbt, PostgreSQL |
-| [KIRANA Omnichannel BI](https://github.com/titan2903/kirana-omnichannel-performance-intelligence) | Analytics | ~474K transactions modeled into a star schema, SQL KPI semantic layer on DuckDB, Metabase dashboard |
-| [MangroveSight](https://github.com/titan2903/MangroveSight) ([live](https://mangrovesight.netlify.app)) | WebGIS | Mangrove change detection with PostGIS, Leaflet, and React, plus an AI chat assistant |
-| [FundHub API](https://github.com/titan2903/fundhub-api) | Backend | Crowdfunding API in Go, deployed on GKE with Kubernetes, Terraform, and Ansible |
-
 ## Tech Stack
 
 **Embedded & IoT**
@@ -64,6 +50,8 @@ I build systems where **hardware, software, and data meet** — from ESP32 senso
 ## GitHub Activity
 
 <div align="center">
+  <img src="github-metrics.svg" alt="GitHub metrics: isometric commit calendar, languages, achievements" />
+  <br /><br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=titan2903&theme=github-dark-blue&hide_border=true" />
     <img src="https://streak-stats.demolab.com?user=titan2903&theme=default&hide_border=true" alt="GitHub contribution streak" />
