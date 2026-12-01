@@ -35,18 +35,34 @@ I build systems where **hardware, software, and data meet** — from ESP32 senso
 ## Tech Stack
 
 **Embedded & IoT**
-<p><img src="Assets/tech/embedded.svg" alt="C++, Arduino, Raspberry Pi, ROS, Linux, ESP32, MQTT, InfluxDB" /></p>
+<p>
+  <img src="Assets/tech/embedded.svg" alt="C, C++, Arduino, Raspberry Pi, ROS, Linux, ESP32, PlatformIO, STM32, Arm, MicroPython, MQTT, Node-RED, InfluxDB, Home Assistant" /><br />
+  <img src="Assets/tech/embedded-2.svg" alt="" />
+</p>
 
 **AI & Machine Learning**
-<p><img src="Assets/tech/ai.svg" alt="Python, TensorFlow, PyTorch, scikit-learn, Anaconda, R" /></p>
+<p>
+  <img src="Assets/tech/ai.svg" alt="Python, R, Anaconda, TensorFlow, PyTorch, scikit-learn, OpenCV, Jupyter, NumPy, pandas, Keras, SciPy, Plotly, Hugging Face, LangChain, MLflow, Ollama, Streamlit" /><br />
+  <img src="Assets/tech/ai-2.svg" alt="" />
+</p>
 
 **Data**
-<p><img src="Assets/tech/data.svg" alt="PostgreSQL, MySQL, MongoDB, Elasticsearch, Grafana, Prometheus, Airflow, dbt, DuckDB, Metabase" /></p>
-
-**Software Engineering & DevOps**
 <p>
-  <img src="Assets/tech/software.svg" alt="Go, TypeScript, Node.js, PHP, GraphQL, FastAPI, RabbitMQ, Selenium, Postman" /><br />
-  <img src="Assets/tech/devops.svg" alt="Docker, Kubernetes, Terraform, Ansible, Jenkins, Nginx, GCP, Cloudflare, Heroku, Bash, Git, GitHub" />
+  <img src="Assets/tech/data.svg" alt="PostgreSQL, MySQL, SQLite, MongoDB, Redis, Elasticsearch, Kafka, Grafana, Prometheus, Airflow, dbt, DuckDB, Spark, BigQuery, ClickHouse, MinIO, Metabase" /><br />
+  <img src="Assets/tech/data-2.svg" alt="" />
+</p>
+
+**Software Engineering**
+<p>
+  <img src="Assets/tech/software.svg" alt="Go, TypeScript, JavaScript, Node.js, PHP, Laravel, React, Vue, Next.js, Astro, Vite, HTML, CSS, Tailwind, GraphQL, FastAPI, Flask, Django, RabbitMQ, Selenium, Postman" /><br />
+  <img src="Assets/tech/software-2.svg" alt="" /><br />
+  <img src="Assets/tech/software-3.svg" alt="" />
+</p>
+
+**DevOps & Cloud**
+<p>
+  <img src="Assets/tech/devops.svg" alt="Docker, Kubernetes, Terraform, Ansible, Jenkins, GitHub Actions, Nginx, Ubuntu, GCP, AWS, Cloudflare, Heroku, Netlify, Vercel, Bash, Git, GitHub, GitLab" /><br />
+  <img src="Assets/tech/devops-2.svg" alt="" />
 </p>
 
 ## GitHub Activity
