@@ -68,7 +68,7 @@ I build systems where **hardware, software, and data meet** — from ESP32 senso
 ## GitHub Activity
 
 <div align="center">
-  <img src="github-metrics.svg" alt="GitHub metrics: isometric commit calendar, languages, achievements" />
+  <img src="github-metrics.svg" alt="GitHub metrics: isometric commit calendar and languages" />
   <br /><br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=titan2903&theme=github-dark-blue&hide_border=true" />
