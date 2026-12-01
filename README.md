@@ -6,6 +6,8 @@
 
 Data Science student at Cakrawala University · Jakarta, Indonesia
 
+<a href="https://titanlinktree.netlify.app/"><img src="https://img.shields.io/badge/All_My_Links-titanlinktree.netlify.app-36BCF7?style=for-the-badge&logo=linktree&logoColor=white&labelColor=0D1117" alt="All my links: titanlinktree.netlify.app" /></a>
+
 <a href="https://www.linkedin.com/in/titanio-yudista-153b79192/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:titanioyudista98@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://gitlab.com/titan03"><img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab" /></a>
